@@ -4,7 +4,7 @@ Multi-task segmentation and classification project on dermatology images from th
 The model is a MultiTask U-Net that predicts simultaneously:
 - skin lesion segmentation (boundary + 5 attributes)
 - disease classification (7 classes)
----
+
 
 ## Prerequisites
 
@@ -12,7 +12,6 @@ The model is a MultiTask U-Net that predicts simultaneously:
 - Python 3.14
 - GPU NVIDIA with CUDA 12.8 recommended
 
----
 
 ## 1. Installation
 
@@ -25,8 +24,6 @@ uv sync
 
 uv reads `pyproject.toml` and automatically installs PyTorch along with all other dependencies
 
-
----
 
 ## 2. Downloading the Data
 
@@ -53,7 +50,6 @@ Download the following archives from the official website:
 | `ISIC2018_Task3_Validation_Input` | Validation images |
 | `ISIC2018_Task3_Validation_GroundTruth` | Labels CSV (val) |
 
----
 
 ## 3. Data organization
 
@@ -79,7 +75,6 @@ belle_interview/
 
 Folder names must be kept exactly as shown.
 
----
 
 ## 4. Launch Jupyter
 
@@ -89,7 +84,6 @@ uv run jupyter notebook
 
 This opens Jupyter in your browser. Run the notebooks in the following order.
 
----
 
 ## 5. Notebook 1 — Exploratory Analysis (`Data_analysis.ipynb`)
 
@@ -101,7 +95,6 @@ This notebook allows you to:
 - display sample images with their masks
 - check that the data is loaded correctly
 
----
 
 ## 6. Notebook 2 — Training (`Training.ipynb`)
 
@@ -120,7 +113,7 @@ This notebook:
 | Paramètre | Valeur par défaut | Description |
 |---|---|---|
 | `IMAGE_SIZE` | `256` | Input image resolution |
-| `BATCH_SIZE` | `10` | Batch size |
+| `BATCH_SIZE` | `20` | Batch size |
 | `LEARNING_RATE` | `1e-3` | Learning rate |
 | `NUM_EPOCHS` | `5` | Number of epochs |
 | `SEG_CLASSIF_RATIO` | `0.5` | Weight of classification loss vs segmentation loss |
