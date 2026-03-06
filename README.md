@@ -93,7 +93,8 @@ This opens Jupyter in your browser. Run the notebooks in the following order.
 
 ## 5. Notebook 1 — Exploratory Analysis (`Data_analysis.ipynb`)
 
-Open `Data_analysis.ipynb` and run all cells.
+Open `Data_analysis.ipynb` and run all cells.  
+(Running all cells takes a long time)
 
 This notebook allows you to:  
 - visualize class distributions (segmentation and classification)
