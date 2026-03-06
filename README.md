@@ -93,7 +93,7 @@ Open `Data_analysis.ipynb` and run all cells.
 This notebook allows you to:  
 - visualize class distributions (segmentation and classification)
 - display sample images with their masks
-- check that the data is loaded correctly
+- analyse annotations
 
 
 ## 6. Notebook 2 — Training (`Training.ipynb`)
